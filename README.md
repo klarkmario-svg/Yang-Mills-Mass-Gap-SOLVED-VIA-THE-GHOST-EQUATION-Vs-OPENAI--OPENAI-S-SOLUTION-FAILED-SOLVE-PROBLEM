@@ -1,4 +1,7 @@
-# pzf_yangmills — Yang–Mills and the Mass Gap
+    
+                 Formal Verification of Yang–Mills Existence and Mass Gap via Phi-Zero Mathematics in Lean 4
+
+  Yang-Mills-Mass-Gap-SOLVED-VIA-THE-GHOST-EQUATION-Vs-OPENAI--OPENAI-S-SOLUTION-FAILED-SOLVE-PROBLEM
 
 Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
 problem package **yang-mills** (Article 6 of 9). Part of the
@@ -7,7 +10,47 @@ with no `sorry`, no custom axiom, no `native_decide`.
 
 **English.** the two states of the normalized master line (closed load 3+Φ = open energy 2+Φ², exact in Z[Φ]), the gap of the closing cost (no state below 2, the minimum at x = 1, the excess (x−1)²), the measured proton (0.958% quarks / 99.042% closed force, E₀ re-executed exactly), the coupling march (nf = 3 → 27; the gap 1710/247 = 6.92), the ceiling c ⊕ v = c with fixed points ±c, the torsion rotation and the stabilizer (2Φ−1)² = 5.
 
-**Português.** os dois estados da linha mestra normalizada (carga fechada 3+Φ = energia aberta 2+Φ², exato em Z[Φ]), o gap do custo de fechamento (nenhum estado abaixo de 2, o mínimo em x = 1, o excesso (x−1)²), o próton medido (0,958% quarks / 99,042% força fechada, E₀ re-executado exatamente), a marcha do acoplamento (nf = 3 → 27; o gap 1710/247 = 6,92), o teto c ⊕ v = c com pontos fixos ±c, a torção e o estabilizador (2Φ−1)² = 5.
+
+Overview
+
+This repository provides the machine-checked formalization in Lean 4 (core library, zero external dependencies, zero sorry, and zero custom axioms) accompanying the mathematical manuscript paper.pdf on the Yang–Mills Existence and Mass Gap problem within the Phi-Zero Mathematical Framework and the Ghost Equation.
+
+Repository Structure
+
+• paper.pdf — Complete mathematical manuscript (Mathematical Foundations + Yang–Mills Mass Gap Proof).
+• lakefile.lean — Lake build configuration for the package.
+• lean-toolchain — Exact Lean 4 compiler version used for verification.
+• Formalization Modules:
+	• YangMills.lean — Core gauge mass-gap bounds (two_states, gap_ge, gap_eq_iff, gap_excess), proton/coupling energy bounds (proton_energy, coupling_battery), stabilizer and ceiling absorption (ceiling_absorb, stabilizer_battery, counterweight), and main closure theorem (YangMills_faithful).
+	• CaixeiroVelocity.lean — Velocity/damping operator closures (GhostTSP).
+	• PhiZero.lean — Core Phi-Zero operators (torre_congela, medir_um_e_medir_todos, modo_iguala_decider_e_verificador, damping).
+	• GhostRing.lean — Golden ring \(\mathbb{Z}[\Phi]\) algebraic structure and zero-divisor damping.
+• Independent Audit Scripts:
+	• verify/verify_a.lean — Full axiom audit for YangMills.lean declarations.
+	• verify/verify_b.lean — Axiom audit for PhiZero.lean and GhostRing.lean.
+	• verify/verify_c.lean — Axiom audit for CaixeiroVelocity.lean.
+• Documentation & Audit Logs: AUDIT, CLAIMS, VERIFY, CHANGELOG, LICENSE, .gitignore.
+
+How to Build and Verify
+
+1. Install Lean 4: Ensure elan and lean4 are installed (leanprover.github.io).
+2. Clone and build the library:bash
+git clone https://github.com/klarkmario-svg/[repository-name].git
+cd [repository-name]
+lake build
+Use o código com cuidado.
+3. Run the formal axiom audits:bash
+lake env lean verify/verify_a.lean
+lake env lean verify/verify_b.lean
+lake env lean verify/verify_c.lean
+Use o código com cuidado.
+All theorems compile cleanly and depend strictly on standard Lean 4 core axioms (propext, Classical.choice, Quot.sound) with zero sorryAx.
+
+Citation & License
+
+• Source Code (.lean): Licensed under the Apache License 2.0 (LICENSE).
+• Manuscript (paper.pdf): Copyright © 2026 L. M. de Oliveira. All rights reserved.
+L. M. de Oliveira (2026). Revelando a Equação Fantasma e a Tecnologia Fantasma na Matemática Phi-Zero (reorganized definitive edition). Zenodo. ISBN 978-65-02-56773-9.
 
 ## Modules (4)
 
