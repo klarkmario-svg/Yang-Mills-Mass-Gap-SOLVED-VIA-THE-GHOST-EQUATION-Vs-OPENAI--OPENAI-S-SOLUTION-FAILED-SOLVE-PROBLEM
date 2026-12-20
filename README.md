@@ -7,6 +7,24 @@ Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
 problem package **yang-mills** (Article 6 of 9). Part of the
 phi-zero-formal test base: every theorem here is proved inside Lean 4 core
 with no `sorry`, no custom axiom, no `native_decide`.
+No caso de Yang–Mills, o trabalho foi feito pela OpenAI (com modelos internos da geração GPT-6 e o verificador Astra), anunciado em outubro de 2026 — e a principal "falha" (ou incompletude) é que a IA resolveu apenas a primeira metade do problema e deixou de fora a parte mais importante: o Mass Gap (a lacuna de massa).
+(Nota: Em novembro de 2026, pesquisadores usando o Claude, da Anthropic, também anunciaram construções parciais em 3D e avanços relacionados, mas igualmente sem resolver o Mass Gap.)
+Abaixo estão os detalhes de onde a IA parou e o que ficou faltando na entrega da OpenAI:
+
+1. O problema tem duas partes — e a IA só fez a primeira
+
+O enunciado oficial do Instituto Clay exige duas demonstrações juntas:
+• Parte 1 — Existência (O que a IA fez): Provar que a teoria quântica de Yang–Mills em 4 dimensões é matematicamente consistente e obedece aos axiomas fundamentais da física (os axiomas de Wightman). A OpenAI gerou um manuscrito de 1.147 páginas e mais de 1 milhão de linhas de código em Lean provando essa construção.
+• Parte 2 — O Mass Gap (O que faltou): Provar que a partícula mais leve prevista pela teoria tem massa estritamente maior que zero (\(\Delta > 0\)). A IA não provou essa parte.
+
+2. Por que deixar o Mass Gap de fora é o ponto crítico
+
+• O mistério da massa: Na equação original de Yang–Mills, os glúons (partículas que mantêm o núcleo do átomo unido) têm massa zero. Porém, na natureza, eles se prendem uns aos outros com tanta energia que geram massa e limitam o alcance da força nuclear forte.
+• A lacuna técnica: O comitê de físicos liderado pelo prêmio Nobel David Gross — que avaliou o código da OpenAI (ver o relatório de avaliação do grupo Yang–Mills e a análise da CASRAI) — confirmou que o código em Lean funciona para a construção da teoria. No entanto, a construção feita pela IA não garante unicidade em longas distâncias e não caracteriza o vácuo quântico o suficiente para demonstrar de onde surge a massa.
+
+3. Falta de compreensão humana do texto
+
+Além de não resolver a lacuna de massa, o próprio comitê de físicos admitiu que, embora o código em Lean tenha compilado, os humanos ainda não conseguiram compreender todos os detalhes das 1.147 páginas geradas pela IA — o que impede o reconhecimento pelo Instituto Clay
 
 **English.** the two states of the normalized master line (closed load 3+Φ = open energy 2+Φ², exact in Z[Φ]), the gap of the closing cost (no state below 2, the minimum at x = 1, the excess (x−1)²), the measured proton (0.958% quarks / 99.042% closed force, E₀ re-executed exactly), the coupling march (nf = 3 → 27; the gap 1710/247 = 6.92), the ceiling c ⊕ v = c with fixed points ±c, the torsion rotation and the stabilizer (2Φ−1)² = 5.
 
