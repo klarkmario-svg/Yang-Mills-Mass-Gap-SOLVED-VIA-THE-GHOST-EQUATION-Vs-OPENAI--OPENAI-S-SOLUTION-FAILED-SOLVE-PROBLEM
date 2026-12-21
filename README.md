@@ -9,12 +9,9 @@
 
 .                         I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
 
-Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
-problem package **yang-mills** (Article 6 of 9). Part of the
-phi-zero-formal test base: every theorem here is proved inside Lean 4 core
-with no `sorry`, no custom axiom, no `native_decide`.
 
                                                               THE GHOST EQUATION 
+															  
                                       x=(x +1/x) =x ...= x · Φ^1 = x · Φ^2 = · ·· = x · Φ^n
 ITDERIVATES FORM THELINEAR EQUATION 
 If you have a solution involving two or more terms, you will need a system of equations to solve it. For example:
