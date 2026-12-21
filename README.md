@@ -3,6 +3,9 @@
 
   Yang-Mills-Mass-Gap-SOLVED-VIA-THE-GHOST-EQUATION-Vs-OPENAI--OPENAI-S-SOLUTION-FAILED-SOLVE-PROBLEM
 
+ 
+!!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION  FOUDATIONS::'Manual__Foundation' DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
+
 Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
 problem package **yang-mills** (Article 6 of 9). Part of the
 phi-zero-formal test base: every theorem here is proved inside Lean 4 core
