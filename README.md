@@ -13,6 +13,73 @@ Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
 problem package **yang-mills** (Article 6 of 9). Part of the
 phi-zero-formal test base: every theorem here is proved inside Lean 4 core
 with no `sorry`, no custom axiom, no `native_decide`.
+
+                                                              THE GHOST EQUATION 
+                                      x=(x +1/x) =x ...= x · Φ^1 = x · Φ^2 = · ·· = x · Φ^n
+ITDERIVATES FORM THELINEAR EQUATION 
+If you have a solution involving two or more terms, you will need a system of equations to solve it. For example:
+x + y = a; x + y + z = c;
+x - y = b; or x - y - z = c.
+It is known that in a traditional system of equations, the greater the number of terms, the more complex the solution becomes.
+In the context of the P versus NP problem, the more variables (x, y, z, a, b, c...) there are, the more complex the calculation becomes.
+
+The "Ghost Equation" solves systems of equations using only a single line.
+For instance, how can we solve a system like x + y = 3—which presents only one proposition—compared to a system such as:
+Equation 1: x + y = 5
+Equation 2: xy = 1
+...given that the first case offers only a single finding: x + y = 3?
+
+The "Ghost Equation" solves systems of equations using a single line by reintroducing the first term, 'x', effectively transforming the second term into an expression of 'x'. Observe:
+x + y = 3
+Let us transform 'y' into an expression of 'x' and reintroduce it into the search for a linear solution:
+y = x + 1/x
+
+With 'y' transformed into an 'x'-based format, the solution now consists exclusively of terms expressed in 'x'. x + y = 3 → x (x + 1/x) = 3 → 2x² - 3x + 1 = 0,
+Solving this, we get—using the quadratic formula (Bhaskara's formula):
+x' = (3 + 1) / 4 = 4 / 4 = 1
+x'' = (3 - 1) / 4 = 2/4 = 1/2 (or 0.5)
+
+Linear equation in terms of the number of variables: (x, y, z, a, b, c...)=
+Equation expanding term by term:
+1st term → x
+2nd terms (x, y) → x + (x + 1/x)
+3rd terms (x, y, z) → x + (x + 1/x) + x
+4th or more terms (x, y, z, a) → x + (x + 1/x) + x ... + x · Φ^1 (HERE WE INSERT THE 'GHOST AGENT OF EQUILIBRIUM, 'Φ')
+5th or more terms (x, y, z, a, b, c...) → x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n (HERE THE 'GHOST EQUATION' IS BORN)
+*WHEN THE EQUATION IS CLOSED , IT IS EQUAL TO MATTER = X OU (x + 1/x) 
+*WHEN THE EQUATION IS OPENED, IT IS EQUAL TO ENERGY = → x = (x + 1/x) → x ... → x · Φ^1 → x · Φ^2 → x · Φ^n
+THIS IS THE BEGIN OF SOLUTION
+
+NUMERICAL DILUTION
+
+ FRACTALIZATION in NUMERIC DAMPING – A property that grants the "Ghost Equation" its closure is "golden" damping. Since Φ² = Φ + 1, any power of Φ can be reduced to a first-degree expression: Φⁿ = FₙΦ + Fₙ₋₁, where Fₙ is a Fibonacci sequence (Φ¹ = Φ; Φ² = Φ + 1; Φ³ = 2Φ + 1; Φ⁴ = 3Φ + 2; …).
+Considering the first solved system: x + y = 3, let us calculate exactly how the realized system is structured:
+x + y = 3, y = x + 1/x.
+Substituting this into the first equation: x + (x + 1/x) = 3, which means 2x + 1/x = 3. Multiplying by x (where x ≠ 0): 2x² + 1 = 3x; in standard form:
+2x² − 3x + 1 = 0, Δ = (−3)² − 4 · 2 · 1 = 9 − 8 = 1. (1.7)
+The Phi-Zero System 4
+The roots are: x = (3 ± 1)/4; therefore, x′ = 1 and x″ = 1/2. Answer: the possible values ​​for x are 1 or 1/2.
+With x′ = 1, we have y′ = 1 + 1 = 2 (and, indeed, 1 + 2 = 3); with x″ = 1/2, we have y″ = 1/2 + 2 = 5/2
+(and 1/2 + 5/2 = 3). Both solutions to the system arise from a single line. The same approach resolves the purely reciprocal case, x + 1/x = 3: the quadratic equation x² − 3x + 1 = 0
+yields x = (3 ± √5)/2—that is, x = Φ² ≈ 2.618 or x = Φ⁻² ≈ 0.382. The verification is precise and elegant:
+Φ² + Φ⁻² = (Φ + 1) + (2 − Φ) = 3.
+And its proof relies solely on the exact identities Φ² = Φ + 1 and Φ⁻² = 2 − Φ. With the result being 3, the correct interpretation of the system is as follows:
+3 is the net value obtained from the golden form Φ² + Φ⁻²—the number represents the value, while Φ represents the form;
+an "equal yet different" relationship that Chapter 3 develops into a principle. Φ¹ = 1Φ + 0
+Φ² = 1Φ + 1
+Φ³ = 2Φ + 1
+Φ⁴ = 3Φ + 2
+Φⁿ = Fₙ·Φ + Fₙ₋₁
+"Golden" damping: A property that grants the Golden Equation its closure is "golden" damping: Since Φ² = Φ + 1, any power of Φ can be reduced to a first-degree expression:
+
+Φⁿ = FₙΦ + Fₙ₋₁, (1.10)
+where Fₙ is the Fibonacci sequence (Φ¹ = Φ; Φ² = Φ+1; Φ³ = 2Φ+1; Φ⁴ = 3Φ+2; …)
+The highest power exists on the same linear plane as the lowest: nothing grows without eventually closing the cycle.
+
+Open, the Ghost Equation is energy; closed, it is mass — the Yang–Mills Millennium Problem in the light of the sequence. The two states of the number (dilution of the number over 2 + Φ = energy; seed S(1) = 3 + Φ = 2 + Φ2 = mass); the gap as the minimum cost of closing (N(x) − 2 = (x−1)
+2/x ≥ 0, equality only at 1 = 1); the proton as closed force (99.042% of the mass without mass); the opening that ends at a finite scale (ΛQCD ≈ 247 MeV;glueball  0++ ≈ 1710 MeV > 0 measured on the lattice); and the four variations of the equation (static, subluminal, luminal, metric superluminal) as the fundamental structures of displacement and opening that the consistency in four dimensions demands. To measure is to choose the modules, and the number has never ceased to be one.
+
+
 No caso de Yang–Mills, o trabalho foi feito pela OpenAI (com modelos internos da geração GPT-6 e o verificador Astra), anunciado em outubro de 2026 — e a principal "falha" (ou incompletude) é que a IA resolveu apenas a primeira metade do problema e deixou de fora a parte mais importante: o Mass Gap (a lacuna de massa).
 (Nota: Em novembro de 2026, pesquisadores usando o Claude, da Anthropic, também anunciaram construções parciais em 3D e avanços relacionados, mas igualmente sem resolver o Mass Gap.)
 Abaixo estão os detalhes de onde a IA parou e o que ficou faltando na entrega da OpenAI:
