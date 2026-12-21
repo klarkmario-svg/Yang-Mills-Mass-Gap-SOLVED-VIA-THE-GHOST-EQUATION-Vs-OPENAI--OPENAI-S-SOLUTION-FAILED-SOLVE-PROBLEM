@@ -11,6 +11,40 @@ No caso de Yang–Mills, o trabalho foi feito pela OpenAI (com modelos internos 
 (Nota: Em novembro de 2026, pesquisadores usando o Claude, da Anthropic, também anunciaram construções parciais em 3D e avanços relacionados, mas igualmente sem resolver o Mass Gap.)
 Abaixo estão os detalhes de onde a IA parou e o que ficou faltando na entrega da OpenAI:
 
+.Aqui está a formulação do autor, no centro do manuscrito — a ideia que motivou toda a série:
+    GHOST EQUATION  FULLY OPENED=>  x=(x +1/x) =x ...= x · Φ^1 = x · Φ^2 = · ·· = x · Φ^n
+
+WHEN THE EQUATION IS CLOED , IT IS EQUAL TO MATTER = X OU (x + 1/x)
+WHEN THE EQUATION IS OPENED, IT IS EQUAL TO ENERGY = → x = (x + 1/x) → x ... → x · Φ^1 → x · Φ^2 → x · Φ^n
+
+
+
+aberta é energia
+
+Teorema 3.7 (os dois estados da Equação Fantasma). A Equação Fantasma tem dois estados,
+e os dois são nomes da mesma estrutura:
+(a) FECHADA, ela é MATÉRIA: a equação condensada no átomo
+matéria = x ou matéria = x +1/x
+(16)
+(o par que viaja junto), no centro x = 1: a semente S(1) = 3 + Φ = 2 + Φ2  4,6180339
+(a ponte E0 = m0c2 na Parte 5).
+(b) TOTALMENTE ABERTA, ela é ENERGIA: a linha completa, degrau a degrau,
+= → x = (x + 1/x) → x ... → x · Φ^1 → x · Φ^2 → x · Φ^n
+com cada degrau exato em Z[Φ]: pelo Teorema 3.3, x  Φn = (xFn)Φ + xFn−1 — pares
+inteiros para sempre.
+(c) A abertura GERA O RESÍDUO: abrir até o degrau n deixa o preço da forma Φ−n,
+e o espelho devolve: x  Φn  Φ−n = x exatamente. Nada criado, nada destruído: a energia
+diluída é a matéria que saiu do centro, e o retorno a traz de volta sem perda.
+Proof. (a) é a declaração do par-átomo, equações (4) e (5): fechada, a linha é o próprio mapa
+G(x) = x + 1/x — a matéria com o seu fantasma. (b) cada degrau é multiplicação pela lei (9):
+x  Φn reduz ao par (xFn, xFn−1) pelo amortecimento (12) — exato para todo n, com a tabela
+executada acima. (c) o espelho é a inversa exata (§3.7): ΦnΦ−n = 1 no anel, logo xΦnΦ−n = x:
+o resíduo volta, o circuito fecha a custo líquido zero. No centro x = 1, os dois nomes do estado
+fechado coincidem: 2 + Φ2 = 2 + (Φ + 1) = 3 + Φ — a igualdade que o Lean carrega como
+seed_estados, sem axioma nenhum.
+
+  =WHY AI1S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM?=
+
 1. O problema tem duas partes — e a IA só fez a primeira
 
 O enunciado oficial do Instituto Clay exige duas demonstrações juntas:
