@@ -28,7 +28,7 @@
 > 
 > THE AUTHOR. 
 
-.                         I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
+
 
 
                                                               THE GHOST EQUATION 
