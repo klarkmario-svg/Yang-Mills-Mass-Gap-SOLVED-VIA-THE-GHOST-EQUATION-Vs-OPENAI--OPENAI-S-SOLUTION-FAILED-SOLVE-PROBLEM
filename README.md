@@ -4,9 +4,15 @@
   Yang-Mills-Mass-Gap-SOLVED-VIA-THE-GHOST-EQUATION-Vs-OPENAI--OPENAI-S-SOLUTION-FAILED-SOLVE-PROBLEM
 
   .
- 
+  	 WHY OPENIA'S CCHAT GPT AGENT'S(AND OTHERS LIKE ANTROPIC'S CLAUDE) FAILS TO SOLVE CLAY INSTITUTE MILENIUM MATH  PROBLEMS
+
+THE OPEN IA FAILS EIN SEVERAL POINT 1-DONT BUILLT MATH HUMAN CANN UDERSTND,2 .DONT ANSWERE AL Y THE CCLAY'S QUESTIONS , 3 -THE ANSWER WAS MADE USING ALL OF THEMATH COLECTED FROM IA USERS WHILE  THE GHOST EQUATION AND PHI ZERO WARE MADE USING ORIGINAL IDEAS AND DYSCOVERIES FROM THE AUTHOR MIND.  4.The AI ​​only solved the first half of the problems and left out the most important part, failing to fully address the requirements set forth by the Clay Mathematics Institute and other mathematical centers. This proves that the AI ​​either does not have a 100% mastery of the subject matter or lacks a mathematical foundation as robust as the "PH Zero" mathematics and the "GHOST EQUATION " required to solve these problems. 5 CANT  PROVE HOW AND WHY THE MATTER  IS FORMED. TH GHOST EQUATION SHOS THIS MATTER IS FORMED DUE TO THE MOVINGG OF TH EQUATION FROM ENERGY TO MATER AND THIS GAP IS EXACTLY THE RESULTING OF THIS CHANGING.
+
+	 WHY OPENIA'S CCHAT GPT AGENT'S(AND OTHERS LIKE ANTROPIC'S CLAUDE) FAILS TO SOLVE CLAY INSTITUTE MILENIUM MATH  PROBLEMS
+
                                                                                     ATENTION
-!!!!!!Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay!!!!!!!!
+!!!!!!Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay and nothing more!!!!!!!! in the 'main'  you will see previous test . it test the cetral thedis too ond the full theory at the same time .
+
 
 
 
