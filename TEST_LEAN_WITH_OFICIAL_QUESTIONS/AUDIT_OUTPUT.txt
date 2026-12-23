@@ -1,0 +1,2 @@
+'pzf_yangmills' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'pzf_yangmills_partA' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
