@@ -17,9 +17,7 @@ BELLOW YOU WILL READ HOW TO RUN THE LEAN TES BY YOUR SELF AND THE THEORY USED TO
                                                                                     ATENTION
                                                                                     ATENTION
 																			=THE TWOO VERSIONS OF THE SAME TEST=
-1=SHORT VERSION= Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay and nothing more 2 =FULLTEST= in the 'MAIN'  you will see previous test . it test the central thesis too ond the full theory at the same time .
-
-
+1=SHORT VERSION= Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay and nothing more 2 =FULLTEST= in the 'MAIN'  you will see previous test . it test the central thesis too ond the full theory at the same time.
 
 
       IF YOU SUBMIT THIS MATERIAL TO AN IA ASK IT DEP ANALSE , ONOTONLY SPERFICIAL READING AVOIND IA MEADE MISTAKES
@@ -44,7 +42,7 @@ BELLOW YOU WILL READ HOW TO RUN THE LEAN TES BY YOUR SELF AND THE THEORY USED TO
 
 
 
-
+THE THEORY
                                                               THE GHOST EQUATION 
 															  
                                       x=(x +1/x) =x ...= x · Φ^1 = x · Φ^2 = · ·· = x · Φ^n
