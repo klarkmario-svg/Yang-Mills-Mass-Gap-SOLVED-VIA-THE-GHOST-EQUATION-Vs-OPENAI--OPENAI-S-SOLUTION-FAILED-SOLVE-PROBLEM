@@ -11,7 +11,14 @@ THE OPEN IA FAILS EIN SEVERAL POINT 1-DONT BUILLT MATH HUMAN CANN UDERSTND,2 .DO
 	 WHY OPENIA'S CCHAT GPT AGENT'S(AND OTHERS LIKE ANTROPIC'S CLAUDE) FAILS TO SOLVE CLAY INSTITUTE MILENIUM MATH  PROBLEMS
 
                                                                                     ATENTION
-!!!!!!Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay and nothing more!!!!!!!! in the 'main'  you will see previous test . it test the cetral thedis too ond the full theory at the same time .
+BELLOW YOU WILL RAD HOW TO RUN THE LEAN TES BY YOUR SELF AND THE THEEORY USED TO SOLVE THE PROBBLE   
+ .
+ 
+                                                                                    ATENTION
+                                                                                    ATENTION
+																			=THE TWOO VERSIONS OF THE SAME TEST=
+1=SHORT VERSION= Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay and nothing more 2 =FULLTEST= in the 'MAIN'  you will see previous test . it test the central thesis too ond the full theory at the same time .
+
 
 
 
